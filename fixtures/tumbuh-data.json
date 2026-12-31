@@ -1,0 +1,3181 @@
+{
+ "_catatan": "Umur dari hari pertama haid terakhir. catatan[hari 0..6]; minggu 40 hanya satu. Belum dicek tenaga kesehatan; cek=true yang paling perlu.",
+ "_sumber": {
+  "NHS": "https://www.nhs.uk/best-start-in-life/pregnancy/week-by-week-guide-to-pregnancy/",
+  "Mayo Clinic": [
+   "https://www.mayoclinic.org/prenatal-care/art-20045302",
+   "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/in-depth/fetal-development/art-20046151",
+   "https://mayoclinic.org/fetal-development/art-20045997"
+  ],
+  "Cleveland Clinic": "https://my.clevelandclinic.org/health/articles/fetal-development-stages-of-growth",
+  "MedlinePlus": "https://medlineplus.gov/ency/article/002398.htm",
+  "MSD Manual": "https://www.msdmanuals.com/id/home/multimedia/table/kehamilan-minggu-demi-minggu",
+  "UNSW Embryology": "https://embryology.med.unsw.edu.au/embryology/index.php/Fetal_Development",
+  "Perinatology.com": "https://perinatology.com/Reference/Fetal development.htm"
+ },
+ "minggu": {
+  "4": {
+   "panjang": "2 mm",
+   "ukur": "bokong",
+   "berat": null,
+   "banding": "Sebesar biji kecil",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 2 mm",
+     "isi": "Dari kepala sampai bokong.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sebesar biji kecil",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Dia ada di kantung berisi cairan",
+     "isi": "Cairannya jadi bantalan.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Makanannya dari kantung kuning telur",
+     "isi": "Sebelum plasentanya siap.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "nutrition"
+    },
+    {
+     "judul": "Plasentanya mulai disiapkan",
+     "isi": "Dari lapisan luar tubuhnya.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "spa"
+    },
+    {
+     "judul": "Dia menempel di dinding rahim",
+     "isi": "Dari situ dia mulai tumbuh.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "favorite"
+    },
+    {
+     "judul": "Besok masuk minggu 5",
+     "isi": "Kepala dan jantungnya mulai ada.",
+     "sumber": "",
+     "cek": false,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Dia ada di kantung berisi cairan",
+     "isi": "Cairannya jadi bantalan.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Makanannya dari kantung kuning telur",
+     "isi": "Sebelum plasentanya siap.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "nutrition"
+    },
+    {
+     "judul": "Plasentanya mulai disiapkan",
+     "isi": "Dari lapisan luar tubuhnya.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "spa"
+    },
+    {
+     "judul": "Dia menempel di dinding rahim",
+     "isi": "Dari situ dia mulai tumbuh.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "favorite"
+    }
+   ]
+  },
+  "5": {
+   "panjang": "2 mm",
+   "ukur": "bokong",
+   "berat": null,
+   "banding": "Sebesar biji wijen",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 2 mm",
+     "isi": "Dari kepala sampai bokong.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sebesar biji wijen",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Jantungnya mulai terbentuk",
+     "isi": "Sekitar minggu ini mulai berdenyut.",
+     "sumber": "NHS, Cleveland Clinic",
+     "cek": false,
+     "ikon": "favorite"
+    },
+    {
+     "judul": "Otak dan sarafnya mulai dibuat",
+     "isi": "Tumbuhnya cepat sekali.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "psychology"
+    },
+    {
+     "judul": "Wajahnya mulai ada bentuknya",
+     "isi": "Hidungnya masih kecil sekali.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "face"
+    },
+    {
+     "judul": "Tali pusatnya mulai disiapkan",
+     "isi": "Dari pembuluh darah kecilnya.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "spa"
+    },
+    {
+     "judul": "Besok masuk minggu 6",
+     "isi": "Tunas tangan dan kakinya muncul.",
+     "sumber": "",
+     "cek": false,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Jantungnya mulai terbentuk",
+     "isi": "Sekitar minggu ini mulai berdenyut.",
+     "sumber": "NHS, Cleveland Clinic",
+     "cek": false,
+     "ikon": "favorite"
+    },
+    {
+     "judul": "Otak dan sarafnya mulai dibuat",
+     "isi": "Tumbuhnya cepat sekali.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "psychology"
+    },
+    {
+     "judul": "Wajahnya mulai ada bentuknya",
+     "isi": "Hidungnya masih kecil sekali.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "face"
+    },
+    {
+     "judul": "Tali pusatnya mulai disiapkan",
+     "isi": "Dari pembuluh darah kecilnya.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "spa"
+    }
+   ]
+  },
+  "6": {
+   "panjang": "6 mm",
+   "ukur": "bokong",
+   "berat": null,
+   "banding": "Sebesar kacang polong",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 6 mm",
+     "isi": "Dari kepala sampai bokong.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sebesar kacang polong",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Ada ekor kecilnya",
+     "isi": "Nanti hilang sendiri.",
+     "sumber": "NHS, Cleveland Clinic",
+     "cek": false,
+     "ikon": "child_care"
+    },
+    {
+     "judul": "Tunas tangan dan kakinya muncul",
+     "isi": "Bentuknya masih seperti tonjolan.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "pan_tool"
+    },
+    {
+     "judul": "Calon telinganya mulai terlihat",
+     "isi": "Masih berupa lekukan kecil.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "hearing"
+    },
+    {
+     "judul": "Kulitnya bening dan tipis",
+     "isi": "Baru selapis.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Besok masuk minggu 7",
+     "isi": "Tangannya makin panjang.",
+     "sumber": "",
+     "cek": false,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Ada ekor kecilnya",
+     "isi": "Nanti hilang sendiri.",
+     "sumber": "NHS, Cleveland Clinic",
+     "cek": false,
+     "ikon": "child_care"
+    },
+    {
+     "judul": "Tunas tangan dan kakinya muncul",
+     "isi": "Bentuknya masih seperti tonjolan.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "pan_tool"
+    },
+    {
+     "judul": "Calon telinganya mulai terlihat",
+     "isi": "Masih berupa lekukan kecil.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "hearing"
+    },
+    {
+     "judul": "Kulitnya bening dan tipis",
+     "isi": "Baru selapis.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "water_drop"
+    }
+   ]
+  },
+  "7": {
+   "panjang": "10 mm",
+   "ukur": "bokong",
+   "berat": null,
+   "banding": "Sebesar anggur",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 10 mm",
+     "isi": "Dari kepala sampai bokong.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sebesar anggur",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Dahinya terlihat besar",
+     "isi": "Otaknya tumbuh paling cepat.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "psychology"
+    },
+    {
+     "judul": "Tangannya makin panjang",
+     "isi": "Ujungnya pipih, calon telapak.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "pan_tool"
+    },
+    {
+     "judul": "Kelopak matanya mulai tumbuh",
+     "isi": "Nanti menutup matanya.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "visibility_off"
+    },
+    {
+     "judul": "Calon tulangnya mulai dibuat",
+     "isi": "Sekarang masih tulang rawan.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "accessibility_new"
+    },
+    {
+     "judul": "Besok masuk minggu 8",
+     "isi": "Jarinya mulai terbentuk.",
+     "sumber": "",
+     "cek": false,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Dahinya terlihat besar",
+     "isi": "Otaknya tumbuh paling cepat.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "psychology"
+    },
+    {
+     "judul": "Tangannya makin panjang",
+     "isi": "Ujungnya pipih, calon telapak.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "pan_tool"
+    },
+    {
+     "judul": "Kelopak matanya mulai tumbuh",
+     "isi": "Nanti menutup matanya.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "visibility_off"
+    },
+    {
+     "judul": "Calon tulangnya mulai dibuat",
+     "isi": "Sekarang masih tulang rawan.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "accessibility_new"
+    }
+   ]
+  },
+  "8": {
+   "panjang": "16 mm",
+   "ukur": "bokong",
+   "berat": null,
+   "banding": "Sebesar rasberi",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 16 mm",
+     "isi": "Dari kepala sampai bokong.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sebesar rasberi",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Kepalanya mulai lurus",
+     "isi": "Tadinya melengkung.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "face"
+    },
+    {
+     "judul": "Lengannya lebih panjang dari kakinya",
+     "isi": "Bagian atas tumbuh lebih dulu.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "accessibility_new"
+    },
+    {
+     "judul": "Jari tangannya mulai terbentuk",
+     "isi": "Tangannya masih mirip dayung.",
+     "sumber": "Mayo Clinic, MedlinePlus",
+     "cek": false,
+     "ikon": "pan_tool"
+    },
+    {
+     "judul": "Telinganya mulai terbentuk",
+     "isi": "Matanya juga mulai terlihat.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "hearing"
+    },
+    {
+     "judul": "Besok masuk minggu 9",
+     "isi": "Wajahnya makin jelas.",
+     "sumber": "",
+     "cek": false,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Kepalanya mulai lurus",
+     "isi": "Tadinya melengkung.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "face"
+    },
+    {
+     "judul": "Lengannya lebih panjang dari kakinya",
+     "isi": "Bagian atas tumbuh lebih dulu.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "accessibility_new"
+    },
+    {
+     "judul": "Jari tangannya mulai terbentuk",
+     "isi": "Tangannya masih mirip dayung.",
+     "sumber": "Mayo Clinic, MedlinePlus",
+     "cek": false,
+     "ikon": "pan_tool"
+    },
+    {
+     "judul": "Telinganya mulai terbentuk",
+     "isi": "Matanya juga mulai terlihat.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "hearing"
+    }
+   ]
+  },
+  "9": {
+   "panjang": "22 mm",
+   "ukur": "bokong",
+   "berat": null,
+   "banding": "Sebesar stroberi",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 22 mm",
+     "isi": "Dari kepala sampai bokong.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sebesar stroberi",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Wajahnya makin jelas",
+     "isi": "Mulutnya kecil sekali.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "face"
+    },
+    {
+     "judul": "Kelopak mata melindungi matanya",
+     "isi": "Warna matanya mulai ada.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "visibility_off"
+    },
+    {
+     "judul": "Tangan dan kakinya terbentuk",
+     "isi": "Jarinya masih berupa alur.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "pan_tool"
+    },
+    {
+     "judul": "Kepalanya setengah panjang tubuhnya",
+     "isi": "Nanti badannya menyusul.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Besok masuk minggu 10",
+     "isi": "Jarinya mulai terpisah.",
+     "sumber": "",
+     "cek": false,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Wajahnya makin jelas",
+     "isi": "Mulutnya kecil sekali.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "face"
+    },
+    {
+     "judul": "Kelopak mata melindungi matanya",
+     "isi": "Warna matanya mulai ada.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "visibility_off"
+    },
+    {
+     "judul": "Tangan dan kakinya terbentuk",
+     "isi": "Jarinya masih berupa alur.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "pan_tool"
+    },
+    {
+     "judul": "Kepalanya setengah panjang tubuhnya",
+     "isi": "Nanti badannya menyusul.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "straighten"
+    }
+   ]
+  },
+  "10": {
+   "panjang": "3 cm",
+   "ukur": "bokong",
+   "berat": null,
+   "banding": "Sebesar aprikot kecil",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 3 cm",
+     "isi": "Dari kepala sampai bokong.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sebesar aprikot kecil",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Jari-jarinya sudah terpisah",
+     "isi": "Selaputnya sudah hilang.",
+     "sumber": "Mayo Clinic, Cleveland Clinic",
+     "cek": false,
+     "ikon": "pan_tool"
+    },
+    {
+     "judul": "Sikunya bisa menekuk",
+     "isi": "Gerakannya masih tersentak-sentak.",
+     "sumber": "Mayo Clinic, NHS",
+     "cek": false,
+     "ikon": "accessibility_new"
+    },
+    {
+     "judul": "Daun telinganya mulai terbentuk",
+     "isi": "Bibir atasnya juga terlihat.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "hearing"
+    },
+    {
+     "judul": "Bakal gigi susunya sudah ada",
+     "isi": "Tersimpan di dalam rahang.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "face"
+    },
+    {
+     "judul": "Besok masuk minggu 11",
+     "isi": "Kukunya mulai ada.",
+     "sumber": "",
+     "cek": false,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Jari-jarinya sudah terpisah",
+     "isi": "Selaputnya sudah hilang.",
+     "sumber": "Mayo Clinic, Cleveland Clinic",
+     "cek": false,
+     "ikon": "pan_tool"
+    },
+    {
+     "judul": "Sikunya bisa menekuk",
+     "isi": "Gerakannya masih tersentak-sentak.",
+     "sumber": "Mayo Clinic, NHS",
+     "cek": false,
+     "ikon": "accessibility_new"
+    },
+    {
+     "judul": "Daun telinganya mulai terbentuk",
+     "isi": "Bibir atasnya juga terlihat.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "hearing"
+    },
+    {
+     "judul": "Bakal gigi susunya sudah ada",
+     "isi": "Tersimpan di dalam rahang.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "face"
+    }
+   ]
+  },
+  "11": {
+   "panjang": "4,1 cm",
+   "ukur": "bokong",
+   "berat": null,
+   "banding": "Sebesar buah ara",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 4,1 cm",
+     "isi": "Dari kepala sampai bokong.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sebesar buah ara",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Kukunya mulai ada",
+     "isi": "Di ujung jari yang kecil sekali.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "pan_tool"
+    },
+    {
+     "judul": "Tangannya bisa buka dan tutup",
+     "isi": "Mulutnya juga.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "child_care"
+    },
+    {
+     "judul": "Lutut dan sikunya sudah bekerja",
+     "isi": "Tendangannya belum terasa.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "accessibility_new"
+    },
+    {
+     "judul": "Kulitnya masih bening",
+     "isi": "Tulangnya mulai mengeras.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Besok masuk minggu 12",
+     "isi": "Bentuknya makin mirip bayi.",
+     "sumber": "",
+     "cek": false,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Kukunya mulai ada",
+     "isi": "Di ujung jari yang kecil sekali.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "pan_tool"
+    },
+    {
+     "judul": "Tangannya bisa buka dan tutup",
+     "isi": "Mulutnya juga.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "child_care"
+    },
+    {
+     "judul": "Lutut dan sikunya sudah bekerja",
+     "isi": "Tendangannya belum terasa.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "accessibility_new"
+    },
+    {
+     "judul": "Kulitnya masih bening",
+     "isi": "Tulangnya mulai mengeras.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "water_drop"
+    }
+   ]
+  },
+  "12": {
+   "panjang": "5,4 cm",
+   "ukur": "bokong",
+   "berat": null,
+   "banding": "Sebesar buah plum",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 5,4 cm",
+     "isi": "Dari kepala sampai bokong.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sebesar buah plum",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Bentuknya sudah seperti bayi",
+     "isi": "Kepalanya masih besar.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "child_care"
+    },
+    {
+     "judul": "Tulangnya makin keras",
+     "isi": "Ototnya ikut tumbuh.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "accessibility_new"
+    },
+    {
+     "judul": "Organ utamanya sudah ada",
+     "isi": "Sekarang tinggal dimatangkan.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "favorite"
+    },
+    {
+     "judul": "Dia menelan air ketuban",
+     "isi": "Lalu keluar lagi jadi pipis.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Besok masuk minggu 13",
+     "isi": "Gerakannya makin terarah.",
+     "sumber": "",
+     "cek": false,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Bentuknya sudah seperti bayi",
+     "isi": "Kepalanya masih besar.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "child_care"
+    },
+    {
+     "judul": "Tulangnya makin keras",
+     "isi": "Ototnya ikut tumbuh.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "accessibility_new"
+    },
+    {
+     "judul": "Organ utamanya sudah ada",
+     "isi": "Sekarang tinggal dimatangkan.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "favorite"
+    },
+    {
+     "judul": "Dia menelan air ketuban",
+     "isi": "Lalu keluar lagi jadi pipis.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "water_drop"
+    }
+   ]
+  },
+  "13": {
+   "panjang": "7,4 cm",
+   "ukur": "bokong",
+   "berat": null,
+   "banding": "Sebesar buah persik",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 7,4 cm",
+     "isi": "Dari kepala sampai bokong.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sebesar buah persik",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Gerakannya makin terarah",
+     "isi": "Ada yang sudah mengisap jempol.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "child_care"
+    },
+    {
+     "judul": "Badannya mengejar kepalanya",
+     "isi": "Perbandingannya makin pas.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Pita suaranya mulai terbentuk",
+     "isi": "Suaranya baru keluar setelah lahir.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "face"
+    },
+    {
+     "judul": "Kulitnya tipis dan bening",
+     "isi": "Tulangnya mulai mengeras.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Besok masuk minggu 14",
+     "isi": "Lehernya makin jelas.",
+     "sumber": "",
+     "cek": false,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Gerakannya makin terarah",
+     "isi": "Ada yang sudah mengisap jempol.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "child_care"
+    },
+    {
+     "judul": "Badannya mengejar kepalanya",
+     "isi": "Perbandingannya makin pas.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Pita suaranya mulai terbentuk",
+     "isi": "Suaranya baru keluar setelah lahir.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "face"
+    },
+    {
+     "judul": "Kulitnya tipis dan bening",
+     "isi": "Tulangnya mulai mengeras.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "water_drop"
+    }
+   ]
+  },
+  "14": {
+   "panjang": "8,5 cm",
+   "ukur": "bokong",
+   "berat": "90 gram",
+   "banding": "Sebesar buah kiwi",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 8,5 cm",
+     "isi": "Dari kepala sampai bokong.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sebesar buah kiwi",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Lehernya makin jelas",
+     "isi": "Kepalanya makin bulat.",
+     "sumber": "Mayo Clinic, NHS",
+     "cek": false,
+     "ikon": "face"
+    },
+    {
+     "judul": "Dia bisa menoleh",
+     "isi": "Tangannya bisa sampai ke mulut.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "child_care"
+    },
+    {
+     "judul": "Sidik jarinya mulai terbentuk",
+     "isi": "Tiap orang punya yang berbeda.",
+     "sumber": "Cleveland Clinic, NHS",
+     "cek": false,
+     "ikon": "fingerprint"
+    },
+    {
+     "judul": "Rambut halusnya mulai tumbuh",
+     "isi": "Kulitnya juga menebal.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Besok masuk minggu 15",
+     "isi": "Rambut halus mulai menutupinya.",
+     "sumber": "",
+     "cek": false,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Lehernya makin jelas",
+     "isi": "Kepalanya makin bulat.",
+     "sumber": "Mayo Clinic, NHS",
+     "cek": false,
+     "ikon": "face"
+    },
+    {
+     "judul": "Dia bisa menoleh",
+     "isi": "Tangannya bisa sampai ke mulut.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "child_care"
+    },
+    {
+     "judul": "Sidik jarinya mulai terbentuk",
+     "isi": "Tiap orang punya yang berbeda.",
+     "sumber": "Cleveland Clinic, NHS",
+     "cek": false,
+     "ikon": "fingerprint"
+    },
+    {
+     "judul": "Rambut halusnya mulai tumbuh",
+     "isi": "Kulitnya juga menebal.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "water_drop"
+    }
+   ]
+  },
+  "15": {
+   "panjang": "10,1 cm",
+   "ukur": "bokong",
+   "berat": "120 gram",
+   "banding": "Sebesar apel",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 10,1 cm",
+     "isi": "Dari kepala sampai bokong.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sebesar apel",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Rambut halus menutupi tubuhnya",
+     "isi": "Namanya lanugo.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Alis dan bulu matanya mulai tumbuh",
+     "isi": "Rambut kepalanya juga mulai berpola.",
+     "sumber": "NHS, Mayo Clinic",
+     "cek": false,
+     "ikon": "visibility_off"
+    },
+    {
+     "judul": "Dia latihan bernapas",
+     "isi": "Pakai air ketuban.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "air"
+    },
+    {
+     "judul": "Telinganya pindah ke tempatnya",
+     "isi": "Sebentar lagi pas di sisi kepala.",
+     "sumber": "Cleveland Clinic, Mayo Clinic",
+     "cek": false,
+     "ikon": "hearing"
+    },
+    {
+     "judul": "Besok masuk minggu 16",
+     "isi": "Kepalanya makin tegak.",
+     "sumber": "",
+     "cek": false,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Rambut halus menutupi tubuhnya",
+     "isi": "Namanya lanugo.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Alis dan bulu matanya mulai tumbuh",
+     "isi": "Rambut kepalanya juga mulai berpola.",
+     "sumber": "NHS, Mayo Clinic",
+     "cek": false,
+     "ikon": "visibility_off"
+    },
+    {
+     "judul": "Dia latihan bernapas",
+     "isi": "Pakai air ketuban.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "air"
+    },
+    {
+     "judul": "Telinganya pindah ke tempatnya",
+     "isi": "Sebentar lagi pas di sisi kepala.",
+     "sumber": "Cleveland Clinic, Mayo Clinic",
+     "cek": false,
+     "ikon": "hearing"
+    }
+   ]
+  },
+  "16": {
+   "panjang": "11,6 cm",
+   "ukur": "bokong",
+   "berat": "150 gram",
+   "banding": "Sebesar alpukat",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 11,6 cm",
+     "isi": "Dari kepala sampai bokong.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sebesar alpukat",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Kepalanya sudah tegak",
+     "isi": "Matanya bisa bergerak pelan.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "face"
+    },
+    {
+     "judul": "Dia mulai memasang mimik",
+     "isi": "Masih acak, ototnya belum terkendali.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "child_care"
+    },
+    {
+     "judul": "Tangannya bisa mengepal",
+     "isi": "Kadang seperti meninju.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "pan_tool"
+    },
+    {
+     "judul": "Dia mungkin mulai mendengar",
+     "isi": "Ajak ngobrol, yuk.",
+     "sumber": "Cleveland Clinic",
+     "cek": true,
+     "ikon": "hearing"
+    },
+    {
+     "judul": "Besok masuk minggu 17",
+     "isi": "Dia makin suka berguling.",
+     "sumber": "",
+     "cek": false,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Kepalanya sudah tegak",
+     "isi": "Matanya bisa bergerak pelan.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "face"
+    },
+    {
+     "judul": "Dia mulai memasang mimik",
+     "isi": "Masih acak, ototnya belum terkendali.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "child_care"
+    },
+    {
+     "judul": "Tangannya bisa mengepal",
+     "isi": "Kadang seperti meninju.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "pan_tool"
+    },
+    {
+     "judul": "Dia mungkin mulai mendengar",
+     "isi": "Ajak ngobrol, yuk.",
+     "sumber": "Cleveland Clinic",
+     "cek": true,
+     "ikon": "hearing"
+    }
+   ]
+  },
+  "17": {
+   "panjang": "12 cm",
+   "ukur": "bokong",
+   "berat": "180 gram",
+   "banding": "Sebesar delima",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 12 cm",
+     "isi": "Dari kepala sampai bokong.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sebesar delima",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Kulitnya mulai dilapisi krim putih",
+     "isi": "Namanya verniks, pelindung kulit.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Dia bisa membuka mulutnya",
+     "isi": "Kelopak matanya masih tertutup.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "face"
+    },
+    {
+     "judul": "Dia suka berguling",
+     "isi": "Kadang juga jungkir balik.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "child_care"
+    },
+    {
+     "judul": "Kuku kakinya mulai tumbuh",
+     "isi": "Kuku tangannya juga.",
+     "sumber": "Mayo Clinic, NHS",
+     "cek": false,
+     "ikon": "footprint"
+    },
+    {
+     "judul": "Besok masuk minggu 18",
+     "isi": "Telinganya makin menonjol.",
+     "sumber": "",
+     "cek": false,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Kulitnya mulai dilapisi krim putih",
+     "isi": "Namanya verniks, pelindung kulit.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Dia bisa membuka mulutnya",
+     "isi": "Kelopak matanya masih tertutup.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "face"
+    },
+    {
+     "judul": "Dia suka berguling",
+     "isi": "Kadang juga jungkir balik.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "child_care"
+    },
+    {
+     "judul": "Kuku kakinya mulai tumbuh",
+     "isi": "Kuku tangannya juga.",
+     "sumber": "Mayo Clinic, NHS",
+     "cek": false,
+     "ikon": "footprint"
+    }
+   ]
+  },
+  "18": {
+   "panjang": "14,2 cm",
+   "ukur": "bokong",
+   "berat": "220 gram",
+   "banding": "Sebesar paprika",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 14,2 cm",
+     "isi": "Dari kepala sampai bokong.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sebesar paprika",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Telinganya menonjol",
+     "isi": "Dia mungkin mulai mendengar.",
+     "sumber": "Mayo Clinic",
+     "cek": true,
+     "ikon": "hearing"
+    },
+    {
+     "judul": "Dia banyak bergerak",
+     "isi": "Tangan dan kakinya ikut bergerak.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "child_care"
+    },
+    {
+     "judul": "Refleks mengisapnya tumbuh",
+     "isi": "Menelan juga mulai dilatih.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "nutrition"
+    },
+    {
+     "judul": "Dia mulai punya jam tidur",
+     "isi": "Suara keras bisa membangunkannya.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "bedtime"
+    },
+    {
+     "judul": "Besok masuk minggu 19",
+     "isi": "Dia makin kuat.",
+     "sumber": "",
+     "cek": false,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Telinganya menonjol",
+     "isi": "Dia mungkin mulai mendengar.",
+     "sumber": "Mayo Clinic",
+     "cek": true,
+     "ikon": "hearing"
+    },
+    {
+     "judul": "Dia banyak bergerak",
+     "isi": "Tangan dan kakinya ikut bergerak.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "child_care"
+    },
+    {
+     "judul": "Refleks mengisapnya tumbuh",
+     "isi": "Menelan juga mulai dilatih.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "nutrition"
+    },
+    {
+     "judul": "Dia mulai punya jam tidur",
+     "isi": "Suara keras bisa membangunkannya.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "bedtime"
+    }
+   ]
+  },
+  "19": {
+   "panjang": "15,3 cm",
+   "ukur": "bokong",
+   "berat": "270 gram",
+   "banding": "Sebesar tomat besar",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 15,3 cm",
+     "isi": "Dari kepala sampai bokong.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sebesar tomat besar",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Bakal gigi tetapnya terbentuk",
+     "isi": "Di belakang bakal gigi susu.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "face"
+    },
+    {
+     "judul": "Dia bisa cegukan",
+     "isi": "Kadang ibunya bisa merasakan.",
+     "sumber": "Cleveland Clinic, Mayo Clinic",
+     "cek": true,
+     "ikon": "child_care"
+    },
+    {
+     "judul": "Sidik jarinya sudah khas",
+     "isi": "Tidak ada yang menyamai.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "fingerprint"
+    },
+    {
+     "judul": "Dia makin kuat",
+     "isi": "Suka menendang dan meninju.",
+     "sumber": "Cleveland Clinic",
+     "cek": true,
+     "ikon": "footprint"
+    },
+    {
+     "judul": "Besok masuk minggu 20",
+     "isi": "Dia bisa mengisap jempol.",
+     "sumber": "",
+     "cek": false,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Bakal gigi tetapnya terbentuk",
+     "isi": "Di belakang bakal gigi susu.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "face"
+    },
+    {
+     "judul": "Dia bisa cegukan",
+     "isi": "Kadang ibunya bisa merasakan.",
+     "sumber": "Cleveland Clinic, Mayo Clinic",
+     "cek": true,
+     "ikon": "child_care"
+    },
+    {
+     "judul": "Sidik jarinya sudah khas",
+     "isi": "Tidak ada yang menyamai.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "fingerprint"
+    },
+    {
+     "judul": "Dia makin kuat",
+     "isi": "Suka menendang dan meninju.",
+     "sumber": "Cleveland Clinic",
+     "cek": true,
+     "ikon": "footprint"
+    }
+   ]
+  },
+  "20": {
+   "panjang": "25,6 cm",
+   "ukur": "tumit",
+   "berat": "330 gram",
+   "banding": "Sepanjang pisang",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 25,6 cm",
+     "isi": "Dari kepala sampai tumit.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sepanjang pisang",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Dia bisa mengisap jempol",
+     "isi": "Latihan untuk menyusu nanti.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "child_care"
+    },
+    {
+     "judul": "Gerakannya mungkin mulai terasa",
+     "isi": "Awalnya seperti gelembung kecil.",
+     "sumber": "NHS",
+     "cek": true,
+     "ikon": "footprint"
+    },
+    {
+     "judul": "Rambut di kepalanya mulai ada",
+     "isi": "Masih sangat halus.",
+     "sumber": "Perinatology.com",
+     "cek": false,
+     "ikon": "face"
+    },
+    {
+     "judul": "Krim putih melindungi kulitnya",
+     "isi": "Namanya verniks.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Besok masuk minggu 21",
+     "isi": "Rambut dan alisnya tumbuh.",
+     "sumber": "",
+     "cek": false,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Dia bisa mengisap jempol",
+     "isi": "Latihan untuk menyusu nanti.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "child_care"
+    },
+    {
+     "judul": "Gerakannya mungkin mulai terasa",
+     "isi": "Awalnya seperti gelembung kecil.",
+     "sumber": "NHS",
+     "cek": true,
+     "ikon": "footprint"
+    },
+    {
+     "judul": "Rambut di kepalanya mulai ada",
+     "isi": "Masih sangat halus.",
+     "sumber": "Perinatology.com",
+     "cek": false,
+     "ikon": "face"
+    },
+    {
+     "judul": "Krim putih melindungi kulitnya",
+     "isi": "Namanya verniks.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "water_drop"
+    }
+   ]
+  },
+  "21": {
+   "panjang": "26,7 cm",
+   "ukur": "tumit",
+   "berat": "400 gram",
+   "banding": "Sepanjang wortel",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 26,7 cm",
+     "isi": "Dari kepala sampai tumit.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sepanjang wortel",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Rambut kepala dan alisnya tumbuh",
+     "isi": "Tubuhnya masih berbulu halus.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "face"
+    },
+    {
+     "judul": "Geraknya makin teratur",
+     "isi": "Tangan dan kakinya makin kompak.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "child_care"
+    },
+    {
+     "judul": "Dia lebih berat dari plasentanya",
+     "isi": "Dulu plasentanya yang lebih berat.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "spa"
+    },
+    {
+     "judul": "Bulu halus membantu menghangatkannya",
+     "isi": "Biasanya hilang sebelum lahir.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Besok masuk minggu 22",
+     "isi": "Alisnya makin terlihat.",
+     "sumber": "",
+     "cek": false,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Rambut kepala dan alisnya tumbuh",
+     "isi": "Tubuhnya masih berbulu halus.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "face"
+    },
+    {
+     "judul": "Geraknya makin teratur",
+     "isi": "Tangan dan kakinya makin kompak.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "child_care"
+    },
+    {
+     "judul": "Dia lebih berat dari plasentanya",
+     "isi": "Dulu plasentanya yang lebih berat.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "spa"
+    },
+    {
+     "judul": "Bulu halus membantu menghangatkannya",
+     "isi": "Biasanya hilang sebelum lahir.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "water_drop"
+    }
+   ]
+  },
+  "22": {
+   "panjang": "27,8 cm",
+   "ukur": "tumit",
+   "berat": "480 gram",
+   "banding": "Sebesar ubi jalar",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 27,8 cm",
+     "isi": "Dari kepala sampai tumit.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sebesar ubi jalar",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Alisnya sudah terlihat",
+     "isi": "Rambutnya juga.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "face"
+    },
+    {
+     "judul": "Genggamannya makin kuat",
+     "isi": "Tangannya suka menyentuh sekitarnya.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "pan_tool"
+    },
+    {
+     "judul": "Indra pengecapnya terbentuk",
+     "isi": "Letaknya di lidah.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "nutrition"
+    },
+    {
+     "judul": "Dia bisa dengar detak jantungmu",
+     "isi": "Juga bunyi perutmu.",
+     "sumber": "Cleveland Clinic",
+     "cek": true,
+     "ikon": "hearing"
+    },
+    {
+     "judul": "Besok masuk minggu 23",
+     "isi": "Lemaknya mulai bertambah.",
+     "sumber": "",
+     "cek": false,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Alisnya sudah terlihat",
+     "isi": "Rambutnya juga.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "face"
+    },
+    {
+     "judul": "Genggamannya makin kuat",
+     "isi": "Tangannya suka menyentuh sekitarnya.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "pan_tool"
+    },
+    {
+     "judul": "Indra pengecapnya terbentuk",
+     "isi": "Letaknya di lidah.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "nutrition"
+    },
+    {
+     "judul": "Dia bisa dengar detak jantungmu",
+     "isi": "Juga bunyi perutmu.",
+     "sumber": "Cleveland Clinic",
+     "cek": true,
+     "ikon": "hearing"
+    }
+   ]
+  },
+  "23": {
+   "panjang": "28,9 cm",
+   "ukur": "tumit",
+   "berat": "570 gram",
+   "banding": "Sebesar mangga besar",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 28,9 cm",
+     "isi": "Dari kepala sampai tumit.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sebesar mangga besar",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Lengan dan kakinya sudah sebanding",
+     "isi": "Pas dengan badannya.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "accessibility_new"
+    },
+    {
+     "judul": "Garis telapak kakinya terbentuk",
+     "isi": "Garis jarinya juga.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "footprint"
+    },
+    {
+     "judul": "Lemaknya mulai bertambah",
+     "isi": "Kulitnya masih berkerut.",
+     "sumber": "Cleveland Clinic, UNSW Embryology",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Dia punya waktu tidur dan bangun",
+     "isi": "Juga latihan bernapas.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "bedtime"
+    },
+    {
+     "judul": "Besok masuk minggu 24",
+     "isi": "Tangannya bisa menggenggam.",
+     "sumber": "",
+     "cek": false,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Lengan dan kakinya sudah sebanding",
+     "isi": "Pas dengan badannya.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "accessibility_new"
+    },
+    {
+     "judul": "Garis telapak kakinya terbentuk",
+     "isi": "Garis jarinya juga.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "footprint"
+    },
+    {
+     "judul": "Lemaknya mulai bertambah",
+     "isi": "Kulitnya masih berkerut.",
+     "sumber": "Cleveland Clinic, UNSW Embryology",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Dia punya waktu tidur dan bangun",
+     "isi": "Juga latihan bernapas.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "bedtime"
+    }
+   ]
+  },
+  "24": {
+   "panjang": "30 cm",
+   "ukur": "tumit",
+   "berat": "670 gram",
+   "banding": "Sepanjang jagung",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 30 cm",
+     "isi": "Dari kepala sampai tumit.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sepanjang jagung",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Proporsi tubuhnya sudah pas",
+     "isi": "Tinggal bertambah besar.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Kulitnya masih tipis dan berkerut",
+     "isi": "Lemaknya baru mulai bertambah.",
+     "sumber": "Mayo Clinic, Cleveland Clinic",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Tangannya bisa menggenggam",
+     "isi": "Bisa menyentuh telinga dan tali pusat.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "pan_tool"
+    },
+    {
+     "judul": "Dia bisa bereaksi pada suara",
+     "isi": "Ajak ngobrol, yuk.",
+     "sumber": "Cleveland Clinic, NHS",
+     "cek": true,
+     "ikon": "hearing"
+    },
+    {
+     "judul": "Besok masuk minggu 25",
+     "isi": "Badannya mulai lebih berisi.",
+     "sumber": "",
+     "cek": false,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Proporsi tubuhnya sudah pas",
+     "isi": "Tinggal bertambah besar.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Kulitnya masih tipis dan berkerut",
+     "isi": "Lemaknya baru mulai bertambah.",
+     "sumber": "Mayo Clinic, Cleveland Clinic",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Tangannya bisa menggenggam",
+     "isi": "Bisa menyentuh telinga dan tali pusat.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "pan_tool"
+    },
+    {
+     "judul": "Dia bisa bereaksi pada suara",
+     "isi": "Ajak ngobrol, yuk.",
+     "sumber": "Cleveland Clinic, NHS",
+     "cek": true,
+     "ikon": "hearing"
+    }
+   ]
+  },
+  "25": {
+   "panjang": "34,6 cm",
+   "ukur": "tumit",
+   "berat": "780 gram",
+   "banding": "Sepanjang zukini",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 34,6 cm",
+     "isi": "Dari kepala sampai tumit.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sepanjang zukini",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Kulitnya makin halus",
+     "isi": "Lemaknya mengisi dari dalam.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Suara keras bisa bikin dia kaget",
+     "isi": "Kadang sampai menendang.",
+     "sumber": "NHS",
+     "cek": true,
+     "ikon": "hearing"
+    },
+    {
+     "judul": "Cegukannya mungkin terasa",
+     "isi": "Cuma sesekali.",
+     "sumber": "NHS",
+     "cek": true,
+     "ikon": "child_care"
+    },
+    {
+     "judul": "Dia sering ganti posisi",
+     "isi": "Makin aktif bergerak.",
+     "sumber": "MSD Manual, Cleveland Clinic",
+     "cek": true,
+     "ikon": "accessibility_new"
+    },
+    {
+     "judul": "Besok masuk minggu 26",
+     "isi": "Alis dan bulu matanya lengkap.",
+     "sumber": "",
+     "cek": false,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Kulitnya makin halus",
+     "isi": "Lemaknya mengisi dari dalam.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Suara keras bisa bikin dia kaget",
+     "isi": "Kadang sampai menendang.",
+     "sumber": "NHS",
+     "cek": true,
+     "ikon": "hearing"
+    },
+    {
+     "judul": "Cegukannya mungkin terasa",
+     "isi": "Cuma sesekali.",
+     "sumber": "NHS",
+     "cek": true,
+     "ikon": "child_care"
+    },
+    {
+     "judul": "Dia sering ganti posisi",
+     "isi": "Makin aktif bergerak.",
+     "sumber": "MSD Manual, Cleveland Clinic",
+     "cek": true,
+     "ikon": "accessibility_new"
+    }
+   ]
+  },
+  "26": {
+   "panjang": "35,6 cm",
+   "ukur": "tumit",
+   "berat": "910 gram",
+   "banding": "Sepanjang mentimun",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 35,6 cm",
+     "isi": "Dari kepala sampai tumit.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sepanjang mentimun",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Alis dan bulu matanya lengkap",
+     "isi": "Matanya sebentar lagi membuka.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "visibility_off"
+    },
+    {
+     "judul": "Kulitnya mulai punya warna",
+     "isi": "Dari pigmen bernama melanin.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Paru-parunya terus disiapkan",
+     "isi": "Untuk bernapas setelah lahir.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "air"
+    },
+    {
+     "judul": "Matanya sudah terbentuk",
+     "isi": "Warnanya masih bisa berubah.",
+     "sumber": "MedlinePlus, NHS",
+     "cek": false,
+     "ikon": "visibility"
+    },
+    {
+     "judul": "Besok masuk minggu 27",
+     "isi": "Kulitnya makin berisi.",
+     "sumber": "",
+     "cek": false,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Alis dan bulu matanya lengkap",
+     "isi": "Matanya sebentar lagi membuka.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "visibility_off"
+    },
+    {
+     "judul": "Kulitnya mulai punya warna",
+     "isi": "Dari pigmen bernama melanin.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Paru-parunya terus disiapkan",
+     "isi": "Untuk bernapas setelah lahir.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "air"
+    },
+    {
+     "judul": "Matanya sudah terbentuk",
+     "isi": "Warnanya masih bisa berubah.",
+     "sumber": "MedlinePlus, NHS",
+     "cek": false,
+     "ikon": "visibility"
+    }
+   ]
+  },
+  "27": {
+   "panjang": "36,6 cm",
+   "ukur": "tumit",
+   "berat": "1,1 kg",
+   "banding": "Sebesar kembang kol",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 36,6 cm",
+     "isi": "Dari kepala sampai tumit.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sebesar kembang kol",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Kulitnya makin berisi",
+     "isi": "Kerutannya terisi lemak.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Matanya hampir siap membuka",
+     "isi": "Bulu matanya sudah ada.",
+     "sumber": "Mayo Clinic, Cleveland Clinic",
+     "cek": false,
+     "ikon": "visibility_off"
+    },
+    {
+     "judul": "Sarafnya makin matang",
+     "isi": "Otaknya juga tumbuh pesat.",
+     "sumber": "Mayo Clinic, MedlinePlus",
+     "cek": false,
+     "ikon": "psychology"
+    },
+    {
+     "judul": "Organnya makin siap",
+     "isi": "Masih perlu waktu di dalam.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "favorite"
+    },
+    {
+     "judul": "Besok masuk minggu 28",
+     "isi": "Matanya mulai membuka.",
+     "sumber": "",
+     "cek": false,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Kulitnya makin berisi",
+     "isi": "Kerutannya terisi lemak.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Matanya hampir siap membuka",
+     "isi": "Bulu matanya sudah ada.",
+     "sumber": "Mayo Clinic, Cleveland Clinic",
+     "cek": false,
+     "ikon": "visibility_off"
+    },
+    {
+     "judul": "Sarafnya makin matang",
+     "isi": "Otaknya juga tumbuh pesat.",
+     "sumber": "Mayo Clinic, MedlinePlus",
+     "cek": false,
+     "ikon": "psychology"
+    },
+    {
+     "judul": "Organnya makin siap",
+     "isi": "Masih perlu waktu di dalam.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "favorite"
+    }
+   ]
+  },
+  "28": {
+   "panjang": "37,6 cm",
+   "ukur": "tumit",
+   "berat": "1,2 kg",
+   "banding": "Sebesar terung",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 37,6 cm",
+     "isi": "Dari kepala sampai tumit.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sebesar terung",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Matanya mulai membuka",
+     "isi": "Kelopaknya baru terbuka sebagian.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "visibility"
+    },
+    {
+     "judul": "Kepalanya bisa mulai ke bawah",
+     "isi": "Masih bisa berputar lagi.",
+     "sumber": "Cleveland Clinic",
+     "cek": true,
+     "ikon": "accessibility_new"
+    },
+    {
+     "judul": "Jantungnya berdetak lebih cepat darimu",
+     "isi": "Karena jantungnya kecil.",
+     "sumber": "NHS",
+     "cek": true,
+     "ikon": "favorite"
+    },
+    {
+     "judul": "Lemaknya terus bertambah",
+     "isi": "Badannya makin berisi.",
+     "sumber": "UNSW Embryology",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Besok masuk minggu 29",
+     "isi": "Dia suka menendang dan meregang.",
+     "sumber": "",
+     "cek": false,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Matanya mulai membuka",
+     "isi": "Kelopaknya baru terbuka sebagian.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "visibility"
+    },
+    {
+     "judul": "Kepalanya bisa mulai ke bawah",
+     "isi": "Masih bisa berputar lagi.",
+     "sumber": "Cleveland Clinic",
+     "cek": true,
+     "ikon": "accessibility_new"
+    },
+    {
+     "judul": "Jantungnya berdetak lebih cepat darimu",
+     "isi": "Karena jantungnya kecil.",
+     "sumber": "NHS",
+     "cek": true,
+     "ikon": "favorite"
+    },
+    {
+     "judul": "Lemaknya terus bertambah",
+     "isi": "Badannya makin berisi.",
+     "sumber": "UNSW Embryology",
+     "cek": false,
+     "ikon": "water_drop"
+    }
+   ]
+  },
+  "29": {
+   "panjang": "38,6 cm",
+   "ukur": "tumit",
+   "berat": "1,4 kg",
+   "banding": "Sebesar labu madu",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 38,6 cm",
+     "isi": "Dari kepala sampai tumit.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sebesar labu madu",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Tubuhnya sudah lengkap",
+     "isi": "Sekarang tinggal tumbuh besar.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "child_care"
+    },
+    {
+     "judul": "Dia menendang dan meregang",
+     "isi": "Tangannya juga menggenggam.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "footprint"
+    },
+    {
+     "judul": "Otaknya tumbuh pesat",
+     "isi": "Dia makin banyak melihat dan mendengar.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "psychology"
+    },
+    {
+     "judul": "Ruangnya mulai sempit",
+     "isi": "Geraknya bisa terasa seperti sodokan.",
+     "sumber": "Cleveland Clinic",
+     "cek": true,
+     "ikon": "accessibility_new"
+    },
+    {
+     "judul": "Besok masuk minggu 30",
+     "isi": "Matanya bisa terbuka lebar.",
+     "sumber": "",
+     "cek": false,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Tubuhnya sudah lengkap",
+     "isi": "Sekarang tinggal tumbuh besar.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "child_care"
+    },
+    {
+     "judul": "Dia menendang dan meregang",
+     "isi": "Tangannya juga menggenggam.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "footprint"
+    },
+    {
+     "judul": "Otaknya tumbuh pesat",
+     "isi": "Dia makin banyak melihat dan mendengar.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "psychology"
+    },
+    {
+     "judul": "Ruangnya mulai sempit",
+     "isi": "Geraknya bisa terasa seperti sodokan.",
+     "sumber": "Cleveland Clinic",
+     "cek": true,
+     "ikon": "accessibility_new"
+    }
+   ]
+  },
+  "30": {
+   "panjang": "39,9 cm",
+   "ukur": "tumit",
+   "berat": "1,6 kg",
+   "banding": "Sebesar kubis",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 39,9 cm",
+     "isi": "Dari kepala sampai tumit.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sebesar kubis",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Matanya bisa terbuka lebar",
+     "isi": "Penglihatannya terus berkembang.",
+     "sumber": "Mayo Clinic, NHS",
+     "cek": false,
+     "ikon": "visibility"
+    },
+    {
+     "judul": "Rambutnya bisa sudah lebat",
+     "isi": "Ada juga yang masih tipis.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "face"
+    },
+    {
+     "judul": "Dia mulai menjaga suhu tubuhnya",
+     "isi": "Lemaknya ikut membantu.",
+     "sumber": "Cleveland Clinic, NHS",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Otaknya makin matang",
+     "isi": "Tumbuhnya cepat minggu-minggu ini.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "psychology"
+    },
+    {
+     "judul": "Besok masuk minggu 31",
+     "isi": "Badannya makin padat.",
+     "sumber": "",
+     "cek": false,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Matanya bisa terbuka lebar",
+     "isi": "Penglihatannya terus berkembang.",
+     "sumber": "Mayo Clinic, NHS",
+     "cek": false,
+     "ikon": "visibility"
+    },
+    {
+     "judul": "Rambutnya bisa sudah lebat",
+     "isi": "Ada juga yang masih tipis.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "face"
+    },
+    {
+     "judul": "Dia mulai menjaga suhu tubuhnya",
+     "isi": "Lemaknya ikut membantu.",
+     "sumber": "Cleveland Clinic, NHS",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Otaknya makin matang",
+     "isi": "Tumbuhnya cepat minggu-minggu ini.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "psychology"
+    }
+   ]
+  },
+  "31": {
+   "panjang": "41,1 cm",
+   "ukur": "tumit",
+   "berat": "1,8 kg",
+   "banding": "Sebesar kelapa",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 41,1 cm",
+     "isi": "Dari kepala sampai tumit.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sebesar kelapa",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Badannya makin padat",
+     "isi": "Kerutannya makin sedikit.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Dia suka mengisap jari",
+     "isi": "Kadang juga jungkir balik.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "child_care"
+    },
+    {
+     "judul": "Waktu tidurnya makin jelas",
+     "isi": "Dia juga makin peka.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "bedtime"
+    },
+    {
+     "judul": "Beratnya mulai naik cepat",
+     "isi": "Dia sedang mengejar ukuran lahir.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Besok masuk minggu 32",
+     "isi": "Kulitnya tidak bening lagi.",
+     "sumber": "",
+     "cek": false,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Badannya makin padat",
+     "isi": "Kerutannya makin sedikit.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Dia suka mengisap jari",
+     "isi": "Kadang juga jungkir balik.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "child_care"
+    },
+    {
+     "judul": "Waktu tidurnya makin jelas",
+     "isi": "Dia juga makin peka.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "bedtime"
+    },
+    {
+     "judul": "Beratnya mulai naik cepat",
+     "isi": "Dia sedang mengejar ukuran lahir.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "straighten"
+    }
+   ]
+  },
+  "32": {
+   "panjang": "42,4 cm",
+   "ukur": "tumit",
+   "berat": "2,0 kg",
+   "banding": "Sepanjang seikat seledri",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 42,4 cm",
+     "isi": "Dari kepala sampai tumit.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sepanjang seikat seledri",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Kulitnya tidak bening lagi",
+     "isi": "Lemak di bawahnya bertambah.",
+     "sumber": "Cleveland Clinic, NHS",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Bulu halusnya mulai rontok",
+     "isi": "Rambut kepalanya tetap tumbuh.",
+     "sumber": "Mayo Clinic, Cleveland Clinic",
+     "cek": false,
+     "ikon": "face"
+    },
+    {
+     "judul": "Kuku kakinya sudah terlihat",
+     "isi": "Kecil sekali.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "footprint"
+    },
+    {
+     "judul": "Dia sedang menabung lemak",
+     "isi": "Supaya hangat setelah lahir.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Besok masuk minggu 33",
+     "isi": "Matanya makin peka cahaya.",
+     "sumber": "",
+     "cek": false,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Kulitnya tidak bening lagi",
+     "isi": "Lemak di bawahnya bertambah.",
+     "sumber": "Cleveland Clinic, NHS",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Bulu halusnya mulai rontok",
+     "isi": "Rambut kepalanya tetap tumbuh.",
+     "sumber": "Mayo Clinic, Cleveland Clinic",
+     "cek": false,
+     "ikon": "face"
+    },
+    {
+     "judul": "Kuku kakinya sudah terlihat",
+     "isi": "Kecil sekali.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "footprint"
+    },
+    {
+     "judul": "Dia sedang menabung lemak",
+     "isi": "Supaya hangat setelah lahir.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    }
+   ]
+  },
+  "33": {
+   "panjang": "43,7 cm",
+   "ukur": "tumit",
+   "berat": "2,2 kg",
+   "banding": "Sebesar nanas",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 43,7 cm",
+     "isi": "Dari kepala sampai tumit.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sebesar nanas",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Matanya peka pada cahaya",
+     "isi": "Pupilnya bisa membesar dan mengecil.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "visibility"
+    },
+    {
+     "judul": "Tulangnya mengeras",
+     "isi": "Tinggal tulang kepala yang lunak.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "accessibility_new"
+    },
+    {
+     "judul": "Kepalanya dibuat lentur",
+     "isi": "Memudahkan dia lewat jalan lahir.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "face"
+    },
+    {
+     "judul": "Otaknya masih terus tumbuh",
+     "isi": "Sampai setelah lahir juga.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "psychology"
+    },
+    {
+     "judul": "Besok masuk minggu 34",
+     "isi": "Dia mulai meringkuk.",
+     "sumber": "",
+     "cek": false,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Matanya peka pada cahaya",
+     "isi": "Pupilnya bisa membesar dan mengecil.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "visibility"
+    },
+    {
+     "judul": "Tulangnya mengeras",
+     "isi": "Tinggal tulang kepala yang lunak.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "accessibility_new"
+    },
+    {
+     "judul": "Kepalanya dibuat lentur",
+     "isi": "Memudahkan dia lewat jalan lahir.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "face"
+    },
+    {
+     "judul": "Otaknya masih terus tumbuh",
+     "isi": "Sampai setelah lahir juga.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "psychology"
+    }
+   ]
+  },
+  "34": {
+   "panjang": "45 cm",
+   "ukur": "tumit",
+   "berat": "2,4 kg",
+   "banding": "Sebesar melon",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 45 cm",
+     "isi": "Dari kepala sampai tumit.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sebesar melon",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Dia meringkuk",
+     "isi": "Lututnya ditekuk ke dada.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "child_care"
+    },
+    {
+     "judul": "Kuku tangannya sampai ke ujung jari",
+     "isi": "Kecil, tapi sudah lengkap.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "pan_tool"
+    },
+    {
+     "judul": "Krim pelindung kulitnya menebal",
+     "isi": "Namanya verniks.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Tempatnya makin sempit",
+     "isi": "Gerakannya tetap terasa.",
+     "sumber": "NHS",
+     "cek": true,
+     "ikon": "footprint"
+    },
+    {
+     "judul": "Besok masuk minggu 35",
+     "isi": "Badannya makin gemuk.",
+     "sumber": "",
+     "cek": false,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Dia meringkuk",
+     "isi": "Lututnya ditekuk ke dada.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "child_care"
+    },
+    {
+     "judul": "Kuku tangannya sampai ke ujung jari",
+     "isi": "Kecil, tapi sudah lengkap.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "pan_tool"
+    },
+    {
+     "judul": "Krim pelindung kulitnya menebal",
+     "isi": "Namanya verniks.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Tempatnya makin sempit",
+     "isi": "Gerakannya tetap terasa.",
+     "sumber": "NHS",
+     "cek": true,
+     "ikon": "footprint"
+    }
+   ]
+  },
+  "35": {
+   "panjang": "46,2 cm",
+   "ukur": "tumit",
+   "berat": "2,6 kg",
+   "banding": "Sebesar melon madu",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 46,2 cm",
+     "isi": "Dari kepala sampai tumit.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sebesar melon madu",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Badannya makin gemuk",
+     "isi": "Itu membantunya tetap hangat.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Dia hampir memenuhi kantungnya",
+     "isi": "Geraknya tetap terasa.",
+     "sumber": "Mayo Clinic",
+     "cek": true,
+     "ikon": "accessibility_new"
+    },
+    {
+     "judul": "Otaknya belum selesai tumbuh",
+     "isi": "Belum seberat waktu lahir nanti.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "psychology"
+    },
+    {
+     "judul": "Dia punya pola tidur",
+     "isi": "Ada waktu tidur, ada waktu bangun.",
+     "sumber": "MedlinePlus",
+     "cek": false,
+     "ikon": "bedtime"
+    },
+    {
+     "judul": "Besok masuk minggu 36",
+     "isi": "Kepalanya mungkin sudah di bawah.",
+     "sumber": "",
+     "cek": true,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Badannya makin gemuk",
+     "isi": "Itu membantunya tetap hangat.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Dia hampir memenuhi kantungnya",
+     "isi": "Geraknya tetap terasa.",
+     "sumber": "Mayo Clinic",
+     "cek": true,
+     "ikon": "accessibility_new"
+    },
+    {
+     "judul": "Otaknya belum selesai tumbuh",
+     "isi": "Belum seberat waktu lahir nanti.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "psychology"
+    },
+    {
+     "judul": "Dia punya pola tidur",
+     "isi": "Ada waktu tidur, ada waktu bangun.",
+     "sumber": "MedlinePlus",
+     "cek": false,
+     "ikon": "bedtime"
+    }
+   ]
+  },
+  "36": {
+   "panjang": "47,4 cm",
+   "ukur": "tumit",
+   "berat": "2,8 kg",
+   "banding": "Sebesar selada",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 47,4 cm",
+     "isi": "Dari kepala sampai tumit.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sebesar selada",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Banyak bayi kepalanya di bawah",
+     "isi": "Posisi bayimu dicek saat kontrol.",
+     "sumber": "Mayo Clinic",
+     "cek": true,
+     "ikon": "accessibility_new"
+    },
+    {
+     "judul": "Kulitnya makin halus",
+     "isi": "Tangan dan kakinya gemuk.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Dia siap belajar menyusu",
+     "isi": "Sudah bisa mengisap dan mencerna ASI.",
+     "sumber": "NHS",
+     "cek": true,
+     "ikon": "nutrition"
+    },
+    {
+     "judul": "Bulu halusnya makin sedikit",
+     "isi": "Rambut kepalanya yang tumbuh.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "face"
+    },
+    {
+     "judul": "Besok masuk minggu 37",
+     "isi": "Dia latihan tersenyum.",
+     "sumber": "",
+     "cek": false,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Banyak bayi kepalanya di bawah",
+     "isi": "Posisi bayimu dicek saat kontrol.",
+     "sumber": "Mayo Clinic",
+     "cek": true,
+     "ikon": "accessibility_new"
+    },
+    {
+     "judul": "Kulitnya makin halus",
+     "isi": "Tangan dan kakinya gemuk.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Dia siap belajar menyusu",
+     "isi": "Sudah bisa mengisap dan mencerna ASI.",
+     "sumber": "NHS",
+     "cek": true,
+     "ikon": "nutrition"
+    },
+    {
+     "judul": "Bulu halusnya makin sedikit",
+     "isi": "Rambut kepalanya yang tumbuh.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "face"
+    }
+   ]
+  },
+  "37": {
+   "panjang": "48,6 cm",
+   "ukur": "tumit",
+   "berat": "3,0 kg",
+   "banding": "Sepanjang daun bawang besar",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 48,6 cm",
+     "isi": "Dari kepala sampai tumit.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sepanjang daun bawang besar",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Genggamannya kuat",
+     "isi": "Siap menggenggam jarimu.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "pan_tool"
+    },
+    {
+     "judul": "Dia latihan tersenyum",
+     "isi": "Juga cemberut, semuanya masih acak.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "face"
+    },
+    {
+     "judul": "Kepalanya mungkin mulai turun",
+     "isi": "Ke arah panggul.",
+     "sumber": "Mayo Clinic, Cleveland Clinic",
+     "cek": true,
+     "ikon": "accessibility_new"
+    },
+    {
+     "judul": "Kuku kakinya sampai ke ujung",
+     "isi": "Jari kakinya kecil dan lengkap.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "footprint"
+    },
+    {
+     "judul": "Besok masuk minggu 38",
+     "isi": "Bulu halusnya hampir habis.",
+     "sumber": "",
+     "cek": false,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Genggamannya kuat",
+     "isi": "Siap menggenggam jarimu.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "pan_tool"
+    },
+    {
+     "judul": "Dia latihan tersenyum",
+     "isi": "Juga cemberut, semuanya masih acak.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "face"
+    },
+    {
+     "judul": "Kepalanya mungkin mulai turun",
+     "isi": "Ke arah panggul.",
+     "sumber": "Mayo Clinic, Cleveland Clinic",
+     "cek": true,
+     "ikon": "accessibility_new"
+    },
+    {
+     "judul": "Kuku kakinya sampai ke ujung",
+     "isi": "Jari kakinya kecil dan lengkap.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "footprint"
+    }
+   ]
+  },
+  "38": {
+   "panjang": "49,8 cm",
+   "ukur": "tumit",
+   "berat": "3,2 kg",
+   "banding": null,
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 49,8 cm",
+     "isi": "Dari kepala sampai tumit.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Beratnya sekitar 3,2 kg",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "Perinatology.com",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Lingkar kepala dan perutnya mirip",
+     "isi": "Dulu kepalanya jauh lebih besar.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Bulu halusnya hampir habis",
+     "isi": "Kadang masih tersisa sedikit.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Beratnya masih bertambah",
+     "isi": "Tiap minggu sedikit lagi.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "nutrition"
+    },
+    {
+     "judul": "Rambut kepalanya makin tebal",
+     "isi": "Tiap bayi berbeda.",
+     "sumber": "MedlinePlus",
+     "cek": false,
+     "ikon": "face"
+    },
+    {
+     "judul": "Besok masuk minggu 39",
+     "isi": "Dia sudah cukup bulan.",
+     "sumber": "",
+     "cek": true,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Lingkar kepala dan perutnya mirip",
+     "isi": "Dulu kepalanya jauh lebih besar.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Bulu halusnya hampir habis",
+     "isi": "Kadang masih tersisa sedikit.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Beratnya masih bertambah",
+     "isi": "Tiap minggu sedikit lagi.",
+     "sumber": "Cleveland Clinic",
+     "cek": false,
+     "ikon": "nutrition"
+    },
+    {
+     "judul": "Rambut kepalanya makin tebal",
+     "isi": "Tiap bayi berbeda.",
+     "sumber": "MedlinePlus",
+     "cek": false,
+     "ikon": "face"
+    }
+   ]
+  },
+  "39": {
+   "panjang": "50,7 cm",
+   "ukur": "tumit",
+   "berat": "3,4 kg",
+   "banding": "Sebesar semangka kecil",
+   "catatan": [
+    {
+     "judul": "Panjangnya sekitar 50,7 cm",
+     "isi": "Dari kepala sampai tumit.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Sebesar semangka kecil",
+     "isi": "Perkiraan. Tiap bayi berbeda.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "straighten"
+    },
+    {
+     "judul": "Kulitnya makin kuat",
+     "isi": "Dulu hampir bening.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Krim putih mungkin masih ada",
+     "isi": "Membantunya lewat jalan lahir.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "spa"
+    },
+    {
+     "judul": "Lemaknya jadi penghangat",
+     "isi": "Dipakai setelah lahir.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "nutrition"
+    },
+    {
+     "judul": "Dia sudah cukup bulan",
+     "isi": "Tinggal menunggu waktunya.",
+     "sumber": "Mayo Clinic, Cleveland Clinic",
+     "cek": true,
+     "ikon": "child_care"
+    },
+    {
+     "judul": "Besok masuk minggu 40",
+     "isi": "Sebentar lagi ketemu.",
+     "sumber": "",
+     "cek": false,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Kulitnya makin kuat",
+     "isi": "Dulu hampir bening.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "water_drop"
+    },
+    {
+     "judul": "Krim putih mungkin masih ada",
+     "isi": "Membantunya lewat jalan lahir.",
+     "sumber": "NHS",
+     "cek": false,
+     "ikon": "spa"
+    },
+    {
+     "judul": "Lemaknya jadi penghangat",
+     "isi": "Dipakai setelah lahir.",
+     "sumber": "Mayo Clinic",
+     "cek": false,
+     "ikon": "nutrition"
+    },
+    {
+     "judul": "Dia sudah cukup bulan",
+     "isi": "Tinggal menunggu waktunya.",
+     "sumber": "Mayo Clinic, Cleveland Clinic",
+     "cek": true,
+     "ikon": "child_care"
+    }
+   ]
+  },
+  "40": {
+   "panjang": "51,2 cm",
+   "ukur": "tumit",
+   "berat": "3,6 kg",
+   "banding": "Sebesar labu kuning",
+   "catatan": [
+    {
+     "judul": "Hari ini perkiraan lahirnya",
+     "isi": "Bisa lebih cepat atau lebih lambat.",
+     "sumber": "MedlinePlus",
+     "cek": true,
+     "ikon": "calendar_month"
+    }
+   ],
+   "berubah": [
+    {
+     "judul": "Tempatnya sudah sempit sekali",
+     "isi": "Geraknya seharusnya tetap seperti biasa.",
+     "sumber": "NHS",
+     "cek": true,
+     "ikon": "accessibility_new"
+    },
+    {
+     "judul": "Tubuhnya sudah siap lahir",
+     "isi": "Tiap bayi punya waktunya.",
+     "sumber": "MedlinePlus",
+     "cek": true,
+     "ikon": "straighten"
+    }
+   ]
+  }
+ }
+}
