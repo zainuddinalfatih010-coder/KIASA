@@ -1,0 +1,7 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Synthetic emulator workspace. Clients use the authenticated loopback service only.
+    match /{path=**} { allow read, write: if false; }
+  }
+}
