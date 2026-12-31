@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="id"><head><base href="/mobile/"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Kiasa · Sintetis</title><link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icons/apple-touch.png"><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#fffbf7"></head><body style="background:#fffbf7"><script src="flutter_bootstrap.js" async></script>  <script>
+    window.savePassport = encoded => {
+      const bytes = Uint8Array.from(atob(encoded), c => c.charCodeAt(0));
+      const url = URL.createObjectURL(new Blob([bytes], {type: 'application/pdf'}));
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'Kiasa-Passport.pdf';
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(url), 30000);
+    };
+  </script>
+</body></html>
