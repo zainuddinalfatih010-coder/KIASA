@@ -1,0 +1,9 @@
+{
+ "target": "separate hosted test",
+ "calls": 0,
+ "drafts": 0,
+ "live": 0,
+ "failure": "Run 1 · A replayed approval changed the case",
+ "note": "Synthetic inputs. Administrative logistics only. No clinical qualification.",
+ "runs": []
+}

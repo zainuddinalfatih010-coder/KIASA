@@ -1,0 +1,32 @@
+{
+ "synthetic": true,
+ "provider": "local stub, no live calls",
+ "transport": "Firebase emulators, production listener on localhost",
+ "checks": 180,
+ "steps": {
+  "scenario": true,
+  "toolReads": [
+   "read_appointment",
+   "read_permissions",
+   "read_preparation"
+  ],
+  "approval": true,
+  "atomicWrite": true,
+  "replan": true,
+  "independentVerification": true,
+  "journalAndPassport": true,
+  "revocation": true
+ },
+ "refused": [
+  "missing",
+  "edited",
+  "stale",
+  "replayed with other digest",
+  "another household",
+  "helper",
+  "clinician",
+  "partial write"
+ ],
+ "resetKeepsAudit": true,
+ "restart": "service"
+}

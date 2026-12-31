@@ -1,0 +1,9 @@
+{
+ "target": "local rehearsal",
+ "time": "2026-12-31T05:18:20.860Z",
+ "wakeMs": 74,
+ "workflowMs": 1944,
+ "checks": 64,
+ "steps": "draft, approve, replan, approve, attend, record, verify, passport, revoke, reset",
+ "drafting": "rule-based, no model call"
+}

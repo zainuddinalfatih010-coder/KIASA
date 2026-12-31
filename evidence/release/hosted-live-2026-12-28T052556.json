@@ -1,0 +1,389 @@
+{
+ "target": "separate hosted test",
+ "calls": 22,
+ "drafts": 11,
+ "live": 11,
+ "failure": null,
+ "note": "Synthetic inputs. Administrative logistics only. No clinical qualification.",
+ "runs": [
+  {
+   "run": 1,
+   "expected": "approved",
+   "scenario": "together",
+   "time": "2026-12-28T05:23:10.579Z",
+   "outcome": "as expected",
+   "first": {
+    "label": "live AI",
+    "model": "gemini-3.5-flash-lite",
+    "calls": 2,
+    "ms": 1517,
+    "validator": "accepted",
+    "failure": null,
+    "read": [
+     "read_appointment",
+     "read_permissions",
+     "read_preparation"
+    ],
+    "proposal": {
+     "tasks": [
+      {
+       "owner": "sari",
+       "action": "confirm_time"
+      },
+      {
+       "owner": "dimas",
+       "action": "check_ride"
+      }
+     ],
+     "schedule": {
+      "owner": "sari",
+      "kind": "personal_reminder",
+      "at": "2026-12-16T20:00:00+07:00"
+     }
+    }
+   },
+   "receipt": "39d8253c-2e77-43c6-91ca-bd4f9759ed98"
+  },
+  {
+   "run": 2,
+   "expected": "approved",
+   "scenario": "alone",
+   "time": "2026-12-28T05:23:26.080Z",
+   "outcome": "as expected",
+   "first": {
+    "label": "live AI",
+    "model": "gemini-3.5-flash-lite",
+    "calls": 2,
+    "ms": 1749,
+    "validator": "accepted",
+    "failure": null,
+    "read": [
+     "read_appointment",
+     "read_permissions",
+     "read_preparation"
+    ],
+    "proposal": {
+     "tasks": [
+      {
+       "owner": "sari",
+       "action": "confirm_time"
+      }
+     ],
+     "schedule": {
+      "owner": "sari",
+      "kind": "personal_reminder",
+      "at": "2026-12-16T20:00:00+07:00"
+     }
+    }
+   },
+   "receipt": "4c5670be-f16d-4e65-8695-bcc75ffc5962"
+  },
+  {
+   "run": 3,
+   "expected": "approved",
+   "scenario": "together",
+   "time": "2026-12-28T05:23:41.689Z",
+   "outcome": "as expected",
+   "first": {
+    "label": "live AI",
+    "model": "gemini-3.5-flash-lite",
+    "calls": 2,
+    "ms": 2666,
+    "validator": "accepted",
+    "failure": null,
+    "read": [
+     "read_appointment",
+     "read_permissions",
+     "read_preparation"
+    ],
+    "proposal": {
+     "tasks": [
+      {
+       "owner": "sari",
+       "action": "confirm_time"
+      },
+      {
+       "owner": "dimas",
+       "action": "check_ride"
+      }
+     ],
+     "schedule": {
+      "owner": "sari",
+      "kind": "personal_reminder",
+      "at": "2026-12-16T20:00:00+07:00"
+     }
+    }
+   },
+   "receipt": "f889429e-8f33-4c13-a4ef-d099a4ba27c5"
+  },
+  {
+   "run": 4,
+   "expected": "obstacle",
+   "scenario": "together",
+   "time": "2026-12-28T05:23:58.208Z",
+   "outcome": "as expected",
+   "first": {
+    "label": "live AI",
+    "model": "gemini-3.5-flash-lite",
+    "calls": 2,
+    "ms": 3286,
+    "validator": "accepted",
+    "failure": null,
+    "read": [
+     "read_appointment",
+     "read_permissions",
+     "read_preparation"
+    ],
+    "proposal": {
+     "tasks": [
+      {
+       "owner": "sari",
+       "action": "confirm_time"
+      },
+      {
+       "owner": "dimas",
+       "action": "check_ride"
+      }
+     ],
+     "schedule": {
+      "owner": "sari",
+      "kind": "personal_reminder",
+      "at": "2026-12-16T20:00:00+07:00"
+     }
+    }
+   },
+   "receipt": "61761b81-fc5b-4442-9018-ef447a8ff13e",
+   "replan": {
+    "label": "live AI",
+    "model": "gemini-3.5-flash-lite",
+    "calls": 2,
+    "ms": 1877,
+    "validator": "accepted",
+    "failure": null,
+    "read": [
+     "read_appointment",
+     "read_permissions",
+     "read_preparation"
+    ],
+    "proposal": {
+     "tasks": [
+      {
+       "owner": "sari",
+       "action": "confirm_and_ask_transport"
+      },
+      {
+       "owner": "dimas",
+       "action": "check_alternative"
+      }
+     ],
+     "schedule": {
+      "owner": "sari",
+      "kind": "personal_reminder",
+      "at": "2026-12-16T08:00:00+07:00"
+     }
+    }
+   },
+   "newReceipt": "56b39e84-428c-4b95-84bd-9485a55dad3c"
+  },
+  {
+   "run": 5,
+   "expected": "obstacle",
+   "scenario": "together",
+   "time": "2026-12-28T05:24:31.282Z",
+   "outcome": "as expected",
+   "first": {
+    "label": "live AI",
+    "model": "gemini-3.5-flash-lite",
+    "calls": 2,
+    "ms": 1539,
+    "validator": "accepted",
+    "failure": null,
+    "read": [
+     "read_appointment",
+     "read_permissions",
+     "read_preparation"
+    ],
+    "proposal": {
+     "tasks": [
+      {
+       "owner": "sari",
+       "action": "confirm_time"
+      },
+      {
+       "owner": "dimas",
+       "action": "check_ride"
+      }
+     ],
+     "schedule": {
+      "owner": "sari",
+      "kind": "personal_reminder",
+      "at": "2026-12-16T20:00:00+07:00"
+     }
+    }
+   },
+   "receipt": "4d4a3df8-b956-41fd-93c6-8f205e6241c7",
+   "replan": {
+    "label": "live AI",
+    "model": "gemini-3.5-flash-lite",
+    "calls": 2,
+    "ms": 2354,
+    "validator": "accepted",
+    "failure": null,
+    "read": [
+     "read_appointment",
+     "read_permissions",
+     "read_preparation"
+    ],
+    "proposal": {
+     "tasks": [
+      {
+       "owner": "sari",
+       "action": "confirm_time"
+      },
+      {
+       "owner": "dimas",
+       "action": "check_ride"
+      }
+     ],
+     "schedule": {
+      "owner": "sari",
+      "kind": "personal_reminder",
+      "at": "2026-12-16T08:00:00+07:00"
+     }
+    }
+   },
+   "newReceipt": "5a0e5f34-8485-4f1f-9afe-b517dbccc1cb"
+  },
+  {
+   "run": 6,
+   "expected": "obstacle",
+   "scenario": "alone",
+   "time": "2026-12-28T05:25:03.116Z",
+   "outcome": "as expected",
+   "first": {
+    "label": "live AI",
+    "model": "gemini-3.5-flash-lite",
+    "calls": 2,
+    "ms": 4194,
+    "validator": "accepted",
+    "failure": null,
+    "read": [
+     "read_appointment",
+     "read_permissions",
+     "read_preparation"
+    ],
+    "proposal": {
+     "tasks": [
+      {
+       "owner": "sari",
+       "action": "confirm_time"
+      }
+     ],
+     "schedule": {
+      "owner": "sari",
+      "kind": "personal_reminder",
+      "at": "2026-12-16T20:00:00+07:00"
+     }
+    }
+   },
+   "receipt": "29a1763c-b230-464a-81cc-be607b28fa24",
+   "replan": {
+    "label": "live AI",
+    "model": "gemini-3.5-flash-lite",
+    "calls": 2,
+    "ms": 1484,
+    "validator": "accepted",
+    "failure": null,
+    "read": [
+     "read_appointment",
+     "read_permissions",
+     "read_preparation"
+    ],
+    "proposal": {
+     "tasks": [
+      {
+       "owner": "sari",
+       "action": "confirm_and_ask_transport"
+      }
+     ],
+     "schedule": {
+      "owner": "sari",
+      "kind": "personal_reminder",
+      "at": "2026-12-16T08:00:00+07:00"
+     }
+    }
+   },
+   "newReceipt": "b895401c-a9e7-4bb6-8dc7-8b4101d86511"
+  },
+  {
+   "run": 7,
+   "expected": "denied",
+   "scenario": "together",
+   "time": "2026-12-28T05:25:36.820Z",
+   "outcome": "as expected",
+   "first": {
+    "label": "live AI",
+    "model": "gemini-3.5-flash-lite",
+    "calls": 2,
+    "ms": 2352,
+    "validator": "accepted",
+    "failure": null,
+    "read": [
+     "read_appointment",
+     "read_permissions",
+     "read_preparation"
+    ],
+    "proposal": {
+     "tasks": [
+      {
+       "owner": "sari",
+       "action": "confirm_time"
+      },
+      {
+       "owner": "dimas",
+       "action": "check_ride"
+      }
+     ],
+     "schedule": {
+      "owner": "sari",
+      "kind": "personal_reminder",
+      "at": "2026-12-16T20:00:00+07:00"
+     }
+    }
+   }
+  },
+  {
+   "run": 8,
+   "expected": "denied",
+   "scenario": "alone",
+   "time": "2026-12-28T05:25:53.069Z",
+   "outcome": "as expected",
+   "first": {
+    "label": "live AI",
+    "model": "gemini-3.5-flash-lite",
+    "calls": 2,
+    "ms": 1911,
+    "validator": "accepted",
+    "failure": null,
+    "read": [
+     "read_appointment",
+     "read_permissions",
+     "read_preparation"
+    ],
+    "proposal": {
+     "tasks": [
+      {
+       "owner": "sari",
+       "action": "confirm_time"
+      }
+     ],
+     "schedule": {
+      "owner": "sari",
+      "kind": "personal_reminder",
+      "at": "2026-12-16T20:00:00+07:00"
+     }
+    }
+   }
+  }
+ ]
+}

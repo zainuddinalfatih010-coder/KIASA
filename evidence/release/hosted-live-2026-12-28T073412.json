@@ -1,0 +1,420 @@
+{
+ "target": "separate hosted test",
+ "calls": 25,
+ "drafts": 11,
+ "live": 11,
+ "failure": null,
+ "note": "Synthetic inputs. Administrative logistics only. No clinical qualification.",
+ "runs": [
+  {
+   "run": 1,
+   "expected": "approved",
+   "scenario": "together",
+   "time": "2026-12-28T07:30:57.672Z",
+   "outcome": "as expected",
+   "first": {
+    "label": "live AI",
+    "model": "gemma-4-26b-a4b-it",
+    "calls": 2,
+    "ms": 3617,
+    "validator": "accepted",
+    "failure": null,
+    "refused": [],
+    "stalled": 0,
+    "read": [
+     "read_appointment",
+     "read_permissions",
+     "read_preparation"
+    ],
+    "proposal": {
+     "tasks": [
+      {
+       "owner": "sari",
+       "action": "confirm_time"
+      },
+      {
+       "owner": "dimas",
+       "action": "check_ride"
+      }
+     ],
+     "schedule": {
+      "owner": "sari",
+      "kind": "personal_reminder",
+      "at": "2026-12-16T20:00:00+07:00"
+     }
+    }
+   },
+   "receipt": "6fc156cb-72d8-4e4d-8b20-3a2727efa312"
+  },
+  {
+   "run": 2,
+   "expected": "approved",
+   "scenario": "alone",
+   "time": "2026-12-28T07:31:15.271Z",
+   "outcome": "as expected",
+   "first": {
+    "label": "live AI",
+    "model": "gemma-4-26b-a4b-it",
+    "calls": 2,
+    "ms": 2292,
+    "validator": "accepted",
+    "failure": null,
+    "refused": [],
+    "stalled": 0,
+    "read": [
+     "read_appointment",
+     "read_permissions",
+     "read_preparation"
+    ],
+    "proposal": {
+     "tasks": [
+      {
+       "owner": "sari",
+       "action": "confirm_time"
+      }
+     ],
+     "schedule": {
+      "owner": "sari",
+      "kind": "personal_reminder",
+      "at": "2026-12-16T20:00:00+07:00"
+     }
+    }
+   },
+   "receipt": "fc02af41-e8c5-4900-a51e-8e1be99c89f5"
+  },
+  {
+   "run": 3,
+   "expected": "approved",
+   "scenario": "together",
+   "time": "2026-12-28T07:31:31.540Z",
+   "outcome": "as expected",
+   "first": {
+    "label": "live AI",
+    "model": "gemma-4-26b-a4b-it",
+    "calls": 2,
+    "ms": 3451,
+    "validator": "accepted",
+    "failure": null,
+    "refused": [],
+    "stalled": 0,
+    "read": [
+     "read_appointment",
+     "read_permissions",
+     "read_preparation"
+    ],
+    "proposal": {
+     "tasks": [
+      {
+       "owner": "sari",
+       "action": "confirm_time"
+      },
+      {
+       "owner": "dimas",
+       "action": "check_ride"
+      }
+     ],
+     "schedule": {
+      "owner": "sari",
+      "kind": "personal_reminder",
+      "at": "2026-12-16T20:00:00+07:00"
+     }
+    }
+   },
+   "receipt": "f5447ae8-ab49-4ab7-83e9-c0f485e4e4b8"
+  },
+  {
+   "run": 4,
+   "expected": "obstacle",
+   "scenario": "together",
+   "time": "2026-12-28T07:31:49.017Z",
+   "outcome": "as expected",
+   "first": {
+    "label": "live AI",
+    "model": "gemma-4-26b-a4b-it",
+    "calls": 2,
+    "ms": 3223,
+    "validator": "accepted",
+    "failure": null,
+    "refused": [],
+    "stalled": 0,
+    "read": [
+     "read_appointment",
+     "read_permissions",
+     "read_preparation"
+    ],
+    "proposal": {
+     "tasks": [
+      {
+       "owner": "sari",
+       "action": "confirm_time"
+      },
+      {
+       "owner": "dimas",
+       "action": "check_ride"
+      }
+     ],
+     "schedule": {
+      "owner": "sari",
+      "kind": "personal_reminder",
+      "at": "2026-12-16T20:00:00+07:00"
+     }
+    }
+   },
+   "receipt": "b84e695e-8e2a-4761-ba2f-50ea7217e0db",
+   "replan": {
+    "label": "live AI",
+    "model": "gemma-4-26b-a4b-it",
+    "calls": 2,
+    "ms": 2054,
+    "validator": "accepted",
+    "failure": null,
+    "refused": [],
+    "stalled": 0,
+    "read": [
+     "read_appointment",
+     "read_permissions",
+     "read_preparation"
+    ],
+    "proposal": {
+     "tasks": [
+      {
+       "owner": "sari",
+       "action": "confirm_and_ask_transport"
+      },
+      {
+       "owner": "dimas",
+       "action": "check_alternative"
+      }
+     ],
+     "schedule": {
+      "owner": "sari",
+      "kind": "personal_reminder",
+      "at": "2026-12-16T08:00:00+07:00"
+     }
+    }
+   },
+   "newReceipt": "2a516c78-231b-4d7c-bb95-c130e58f4ac3"
+  },
+  {
+   "run": 5,
+   "expected": "obstacle",
+   "scenario": "together",
+   "time": "2026-12-28T07:32:22.430Z",
+   "outcome": "as expected",
+   "first": {
+    "label": "live AI",
+    "model": "gemma-4-26b-a4b-it",
+    "calls": 2,
+    "ms": 3248,
+    "validator": "accepted",
+    "failure": null,
+    "refused": [],
+    "stalled": 0,
+    "read": [
+     "read_appointment",
+     "read_permissions",
+     "read_preparation"
+    ],
+    "proposal": {
+     "tasks": [
+      {
+       "owner": "sari",
+       "action": "confirm_time"
+      },
+      {
+       "owner": "dimas",
+       "action": "check_ride"
+      }
+     ],
+     "schedule": {
+      "owner": "sari",
+      "kind": "personal_reminder",
+      "at": "2026-12-16T20:00:00+07:00"
+     }
+    }
+   },
+   "receipt": "76e60b4e-be8b-43cf-980c-8bcd24233840",
+   "replan": {
+    "label": "live AI",
+    "model": "gemma-4-26b-a4b-it",
+    "calls": 3,
+    "ms": 12394,
+    "validator": "accepted",
+    "failure": null,
+    "refused": [],
+    "stalled": 1,
+    "read": [
+     "read_appointment",
+     "read_permissions",
+     "read_preparation"
+    ],
+    "proposal": {
+     "tasks": [
+      {
+       "owner": "sari",
+       "action": "confirm_time"
+      },
+      {
+       "owner": "dimas",
+       "action": "check_ride"
+      }
+     ],
+     "schedule": {
+      "owner": "sari",
+      "kind": "personal_reminder",
+      "at": "2026-12-16T08:00:00+07:00"
+     }
+    }
+   },
+   "newReceipt": "f5ee3c31-41b6-400e-a5d3-6e36b5dfdfd8"
+  },
+  {
+   "run": 6,
+   "expected": "obstacle",
+   "scenario": "alone",
+   "time": "2026-12-28T07:33:06.387Z",
+   "outcome": "as expected",
+   "first": {
+    "label": "live AI",
+    "model": "gemma-4-26b-a4b-it",
+    "calls": 2,
+    "ms": 3184,
+    "validator": "accepted",
+    "failure": null,
+    "refused": [],
+    "stalled": 0,
+    "read": [
+     "read_appointment",
+     "read_permissions",
+     "read_preparation"
+    ],
+    "proposal": {
+     "tasks": [
+      {
+       "owner": "sari",
+       "action": "confirm_time"
+      }
+     ],
+     "schedule": {
+      "owner": "sari",
+      "kind": "personal_reminder",
+      "at": "2026-12-16T20:00:00+07:00"
+     }
+    }
+   },
+   "receipt": "19a9ea75-0424-4e25-badc-9895ff1f15fd",
+   "replan": {
+    "label": "live AI",
+    "model": "gemma-4-26b-a4b-it",
+    "calls": 4,
+    "ms": 12842,
+    "validator": "accepted",
+    "failure": null,
+    "refused": [
+     {
+      "reason": "policy",
+      "proposal": {
+       "mother": "confirm_time",
+       "family": "none",
+       "reminder": "early"
+      }
+     }
+    ],
+    "stalled": 1,
+    "read": [
+     "read_appointment",
+     "read_permissions",
+     "read_preparation"
+    ],
+    "proposal": {
+     "tasks": [
+      {
+       "owner": "sari",
+       "action": "confirm_and_ask_transport"
+      }
+     ],
+     "schedule": {
+      "owner": "sari",
+      "kind": "personal_reminder",
+      "at": "2026-12-16T08:00:00+07:00"
+     }
+    }
+   },
+   "newReceipt": "2ea743b2-70cd-449f-a863-f9c918ee3c65"
+  },
+  {
+   "run": 7,
+   "expected": "denied",
+   "scenario": "together",
+   "time": "2026-12-28T07:33:50.963Z",
+   "outcome": "as expected",
+   "first": {
+    "label": "live AI",
+    "model": "gemma-4-26b-a4b-it",
+    "calls": 2,
+    "ms": 2603,
+    "validator": "accepted",
+    "failure": null,
+    "refused": [],
+    "stalled": 0,
+    "read": [
+     "read_appointment",
+     "read_permissions",
+     "read_preparation"
+    ],
+    "proposal": {
+     "tasks": [
+      {
+       "owner": "sari",
+       "action": "confirm_time"
+      },
+      {
+       "owner": "dimas",
+       "action": "check_ride"
+      }
+     ],
+     "schedule": {
+      "owner": "sari",
+      "kind": "personal_reminder",
+      "at": "2026-12-16T20:00:00+07:00"
+     }
+    }
+   }
+  },
+  {
+   "run": 8,
+   "expected": "denied",
+   "scenario": "alone",
+   "time": "2026-12-28T07:34:07.554Z",
+   "outcome": "as expected",
+   "first": {
+    "label": "live AI",
+    "model": "gemma-4-26b-a4b-it",
+    "calls": 2,
+    "ms": 4076,
+    "validator": "accepted",
+    "failure": null,
+    "refused": [],
+    "stalled": 0,
+    "read": [
+     "read_appointment",
+     "read_permissions",
+     "read_preparation"
+    ],
+    "proposal": {
+     "tasks": [
+      {
+       "owner": "sari",
+       "action": "confirm_time"
+      }
+     ],
+     "schedule": {
+      "owner": "sari",
+      "kind": "personal_reminder",
+      "at": "2026-12-16T20:00:00+07:00"
+     }
+    }
+   }
+  }
+ ]
+}

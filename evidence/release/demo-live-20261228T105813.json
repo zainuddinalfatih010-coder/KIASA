@@ -1,0 +1,69 @@
+{
+ "target": "public demo, judges link, isolated synthetic copy",
+ "source": "8c92d5c",
+ "deploy": "6c47b27",
+ "at": "2026-12-28T10:58:13.358Z",
+ "checks": [
+  [
+   "judge copy opens",
+   true
+  ],
+  [
+   "draft arrives",
+   true
+  ],
+  [
+   "at most 4 calls",
+   true
+  ],
+  [
+   "fields present",
+   true
+  ],
+  [
+   "nothing written before approval",
+   true
+  ],
+  [
+   "edited approval refused",
+   true
+  ],
+  [
+   "written by the live model",
+   true
+  ],
+  [
+   "exact approval accepted",
+   true
+  ],
+  [
+   "replay writes nothing",
+   true
+  ]
+ ],
+ "note": "Synthetic inputs. Administrative logistics only. No clinical qualification.",
+ "ms": 14434,
+ "provider": "gemma-4-26b-a4b-it",
+ "mode": "live",
+ "calls": 3,
+ "failure": null,
+ "refused": [],
+ "stalled": 1,
+ "plan": {
+  "role": "assistant",
+  "tool_calls": [
+   {
+    "function": {
+     "name": "propose_logistics",
+     "arguments": {
+      "mother": "confirm_time",
+      "family": "check_ride",
+      "reminder": "evening"
+     }
+    }
+   }
+  ]
+ },
+ "replay": 200,
+ "result": "PASS"
+}

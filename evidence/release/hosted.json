@@ -1,0 +1,9 @@
+{
+ "target": "hosted",
+ "time": "2026-12-25T12:02:29.721Z",
+ "wakeMs": 197,
+ "workflowMs": 7883,
+ "checks": 52,
+ "steps": "draft, approve, replan, approve, attend, record, verify, passport, revoke, reset",
+ "drafting": "rule-based, no model call"
+}
