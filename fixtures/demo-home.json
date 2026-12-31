@@ -1,0 +1,17 @@
+{
+  "synthetic": true,
+  "displayName": "Sari",
+  "pregnancy": {
+    "gestationalWeeks": 24,
+    "gestationalDays": 3
+  },
+  "nextAction": "Kontrol kehamilan",
+  "nav": [
+    "Beranda",
+    "Kalender",
+    "Kirana",
+    "Kesehatan",
+    "Profil"
+  ],
+  "notes": "Synthetic content for design only; no clinical inference."
+}
