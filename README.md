@@ -5,7 +5,7 @@ Persiapan kontrol kehamilan yang disusun agen AI, disetujui Ibu, dan diverifikas
 Karya untuk GDGoC IPB Tech League 2026, cabang *Software Development*.
 
 - **Aplikasi KIASA** (Flutter, Android dan web) untuk Ibu dan pendamping yang ia pilih.
-- ***Care Monitor*** (web) untuk dokter dan bidan.
+- ***Care Monitor*** (web) untuk dokter dan operator verifikasi klinik.
 - **Layanan** (Node.js), satu-satunya jalur untuk masuk, izin, dan penulisan data. Data disimpan di Cloud Firestore.
 
 **Semua orang dan catatan di sini fiktif.** KIASA tidak memberi diagnosis, saran klinis, atau skor risiko, dan belum diperiksa untuk dipakai pada pasien sungguhan.
@@ -17,7 +17,7 @@ Pratinjau tanpa masuk: <https://kiasa-demo.vercel.app/preview/>
 1. **Kirana menyusun persiapan kontrol.** Agen membaca tiga data dengan alat yang hanya bisa membaca: jadwal, izin, dan persiapan saat ini. Lalu ia memecah tujuan menjadi perjalanan, pendamping, dan pengingat.
 2. **Ibu memegang keputusan.** Usulan diperiksa aturan tetap di server, lalu Ibu menyetujui usulan yang persis itu. Kalau datanya berubah, persetujuan batal. Persetujuan yang dikirim ulang tidak menulis apa pun.
 3. **Rencana menyesuaikan kendala.** Kalau kendaraan batal atau waktunya bentrok, Kirana menyusun ulang dan tetap meminta persetujuan baru.
-4. **Klinik memverifikasi sendiri.** Dokter mencatat kunjungan dan bidan memverifikasinya. Kirana tidak punya alat untuk keduanya.
+4. **Klinik memverifikasi sendiri.** Dokter mencatat kunjungan dan operator verifikasi klinik mencocokkan bukti serta memverifikasinya secara administratif. Kirana tidak punya alat untuk keduanya.
 5. **Buku KIA yang bisa dibawa.** Ibu melihat riwayat, memilih catatan untuk PDF *Care Passport*, dan bisa menutup akses klinik kapan saja.
 6. **Tumbuh minggu ini.** Ilustrasi dan catatan singkat untuk minggu 4 sampai 40, mengikuti umur kehamilan yang tercatat. Isinya dirangkum dari sumber yang disebut di layar dan **belum ditelaah tenaga kesehatan**.
 
@@ -26,6 +26,34 @@ Setiap usulan diberi label. "AI langsung" berarti disusun model Gemma atau Gemin
 **Pertanyaan dan tanda bahaya.** Kolom tanya mencocokkan kata dengan aturan tetap di ponsel. Ketikan tidak dikirim ke model. Kata tanda bahaya dicocokkan lebih dulu, lalu KIASA mengutip Buku KIA 2024 beserta halamannya. **Daftar kata pemicunya belum diperiksa tenaga kesehatan.** Tombol 119 hanya simulasi dan tidak pernah menelepon.
 
 Repositori ini salinan bersih dari repositori pengembangan privat tim, yang dimulai 14 Desember 2026. Commit-nya disusun ulang per bagian pada 31 Desember 2026, jadi tanggalnya bukan tanggal pengerjaan.
+
+## Contoh penggunaan
+
+Alur berikut berlaku untuk [demo web KIASA](https://kiasa-demo.vercel.app/preview/) terbaru. APK dan kode sumber di repositori ini masih dapat berbeda versinya.
+
+1. Buka **[Aplikasi Ibu](https://kiasa-demo.vercel.app/mobile/)**, pilih **Pasien**, **Coba data contoh**, lalu **Sari, ibu**. Setiap pengunjung mendapat salinan data sendiri.
+2. Di **Kirana**, buka usulan persiapan kontrol, periksa tugas dan pengingatnya, lalu setujui.
+3. Di Profil, buka **Pindah ke halaman Dimas**. Dimas hanya melihat tugas yang telah disetujui Sari. Laporkan tugasnya, lalu kembali ke Sari.
+4. Jika ada kendala, misalnya kendaraan batal, laporkan melalui Kirana. Tinjau dan setujui kembali rencana penggantinya; jadwal kontrol dari klinik tidak diubah oleh Kirana.
+5. Laporkan kehadiran saat kontrol. Di **Profil**, pastikan izin Puskesmas Melati aktif, kemudian salin **Kode keluarga**.
+6. Buka **[Care Monitor](https://kiasa-demo.vercel.app/)**. Masuk sebagai **dr. Ratih, Sp.OG**, tekan **Tambah pasien**, masukkan kode keluarga, lalu buka data pasien dan catat kunjungannya. Masuk kembali melalui akun **Mira, Operator Verifikasi Klinik**, tambahkan keluarga dengan kode yang sama, dan verifikasi bukti kunjungan tersebut.
+7. Kembali ke aplikasi. Kunjungan terverifikasi muncul di linimasa dan dapat dipilih untuk *Care Passport*. Matikan izin Puskesmas di Profil; akses berikutnya oleh petugas ditolak.
+
+## Akun demo
+
+| Peran | Tempat masuk | Kata sandi |
+|---|---|---|
+| Sari, salinan milik pengunjung | Aplikasi, **Coba data contoh** lalu **Sari, ibu** | Tidak perlu |
+| Dimas, di salinan yang sama | Aplikasi, **Coba data contoh** lalu **Dimas, keluarga** | Tidak perlu |
+| Ibu baru, mulai dari kosong | Aplikasi, **Coba data contoh** lalu **Ibu baru** | Tidak perlu |
+| Sari, akun bersama | Aplikasi, nama akun `sari` | Dilampirkan tim |
+| Dimas, akun bersama | Aplikasi, nama akun `dimas` | Dilampirkan tim |
+| dr. Ratih, Sp.OG | *Care Monitor* | Dilampirkan tim |
+| Mira, Operator Verifikasi Klinik | *Care Monitor* | Dilampirkan tim |
+
+**Kewenangan petugas.** dr. Ratih mencatat kunjungan dan data pemeriksaan. Mira mencocokkan bukti dan melakukan verifikasi administratif tanpa mengubah hasil atau memberi penilaian klinis. Mira dapat melihat status akun klinik, tetapi tidak dapat mengubah akun, peran, atau kata sandi. Keduanya hanya dapat mengakses keluarga yang telah memberikan izin.
+
+**Menambah pasien kedua.** Pilih **Ibu baru** di aplikasi dan isi data contoh. Buka Profil, aktifkan izin Puskesmas Melati, lalu salin kode keluarga. Di *Care Monitor*, masuk sebagai dr. Ratih, tekan **Tambah pasien**, masukkan kode tersebut, dan buka pasien baru. Ratih dapat mencatat jadwal kontrol awal pada contoh ibu baru; Kirana kemudian menyiapkan usulan untuk disetujui. Pendaftaran akun ibu permanen belum diaktifkan pada demo web.
 
 ## Teknologi
 
@@ -120,7 +148,7 @@ cd app; ../scripts/flutter.cmd build apk --release --target-platform android-arm
 |---|---|
 | `scripts/integrated.ps1 -Check` | Regresi penuh: HTTP, kedua antarmuka di Chrome, konkurensi, mulai ulang. 711 pemeriksaan |
 | `scripts/integrated.ps1 -Kirana` | Alur agen dan semua penolakannya, dengan model tiruan. 180 pemeriksaan |
-| `scripts/integrated.ps1 -Household` | Data keluarga, pengunjung terpisah, kode klinik, dan jadwal kontrol Ibu baru. 231 pemeriksaan |
+| `scripts/integrated.ps1 -Household` | Data keluarga, pengunjung terpisah, kode keluarga, dan jadwal kontrol Ibu baru. 231 pemeriksaan |
 | `../scripts/flutter.cmd test` di folder `app` | 154 uji aplikasi, termasuk tampilan pada lebar 320 sampai 412 dp. Jalankan setelah `scripts/integrated.ps1`, yang menyiapkan katalognya. Tanpa berkas Buku KIA 2024, uji kutipan buku dilewati |
 | `scripts/hosted.ps1 -Ai -Origin https://alamat-uji` | Delapan skenario dengan model sungguhan di pemasangan uji |
 
@@ -129,36 +157,6 @@ Rekaman uji Gemma 4 26B, 28 Desember 2026, di pemasangan uji yang terpisah: 9 da
 Di situs demo, Gemma aktif lewat tautan khusus juri. Pengunjung lain tanpa sandi, termasuk di APK, memakai aturan tetap. Satu usulan contoh di sana [lulus](evidence/release/demo-live-20261228T105813.json) pada 28 Desember 2026: 3 panggilan, 14,4 detik, satu panggilan macet lalu diulang.
 
 Rekaman uji Gemini 28 Desember 2026, di pemasangan uji yang terpisah: 8 dari 8 skenario sesuai harapan, 11 dari 11 usulan disusun model, 22 panggilan, dan tidak ada perubahan tanpa persetujuan. [Hasil lengkap](evidence/release/hosted-live-2026-12-28T052556.json). Percobaan pertama berhenti karena kesalahan skrip uji, dan [catatannya](evidence/release/hosted-live.json) tetap disimpan.
-
-## Contoh penggunaan
-
-1. Tekan **Coba data contoh**, lalu **Sari, ibu**. Setiap pengunjung mendapat salinan data sendiri. Kirana langsung menyusun usulan untuk kontrol yang sudah terjadwal.
-2. Buka usulan, periksa tugas dan pengingatnya, lalu setujui.
-3. Tekan **Ada kendala** dan pilih kendaraan batal. Usulan baru muncul dan menunggu persetujuan lagi.
-4. Laporkan bahwa Ibu sudah datang ke kontrol.
-5. Salin **Kode klinik** dari Profil. Di *Care Monitor*, pilih **Pakai kode** pada Berkas keluarga. Ratih mencatat kunjungan dan Mira memverifikasinya.
-6. Kembali ke aplikasi. Kunjungan terverifikasi muncul di linimasa dan *Care Passport*.
-7. Tutup akses klinik di Profil. Pembacaan berikutnya oleh klinik ditolak.
-
-## Akun demo
-
-| Peran | Tempat masuk | Kata sandi |
-|---|---|---|
-| Sari, salinan milik pengunjung | Aplikasi, **Coba data contoh** lalu **Sari, ibu** | Tidak perlu |
-| Dimas, di salinan yang sama | Aplikasi, **Coba data contoh** lalu **Dimas, keluarga** | Tidak perlu |
-| Ibu baru, mulai dari kosong | Aplikasi, **Coba data contoh** lalu **Ibu baru** | Tidak perlu |
-| Sari, akun bersama | Aplikasi, nama akun `sari` | Dilampirkan tim |
-| Dimas, akun bersama | Aplikasi, nama akun `dimas` | Dilampirkan tim |
-| Ratih, dokter | *Care Monitor* | Dilampirkan tim |
-| Mira, bidan | *Care Monitor* | Dilampirkan tim |
-
-Tugas Dimas muncul setelah Sari menyetujui rencana kontrolnya. Di ponsel yang sama, keluar dari Sari, lalu pilih Dimas.
-
-Ibu baru belum punya jadwal kontrol. Supaya Kirana bisa menyusun rencananya:
-
-1. Di aplikasi, buka **Profil**, lalu nyalakan izin Puskesmas Melati di **Izin berbagi**. Kode kliniknya tampil di halaman yang sama.
-2. Di *Care Monitor*, masuk sebagai dr. Ratih dengan pilihan **Pakai kode**, lalu tekan **Catat jadwal kontrol**.
-3. Kembali ke aplikasi. Jadwalnya muncul di Beranda, dan Kirana menyiapkan usulan untuk disetujui.
 
 ## Lisensi dan atribusi
 
